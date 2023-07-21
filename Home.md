@@ -1,3 +1,5 @@
+# Configure Windows machine for resolution change.
+
 # Steps
 
 01. In Proxmox, after installation of **Windows** machine, set `Display` to `SPICE` and RAM to `32` MB. After setting it will show `SPICE(qxl,memory=32)`.
