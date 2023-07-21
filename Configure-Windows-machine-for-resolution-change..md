@@ -1,15 +1,15 @@
 # Steps
 
-0. In Proxmox, after installation of **Windows** machine, set `Display` to `SPICE` and RAM to `32` MB. After setting it will show `SPICE(qxl,memory=32)`.
-0. Increase the resolution to any preferred resolution, so you can work for the time being.
-0. Install the mouse driver 
-0. Download [SPICE guest tools](https://www.spice-space.org/download/windows/spice-guest-tools/spice-guest-tools-latest.exe) and install it.
-0. Download latest [vdagent.exe](https://github.com/anandphulwani/vd_agent/releases/latest/download/vdagent.exe) executable.
-0. Download latest [SilentCMD.zip](https://github.com/anandphulwani/vd_agent/releases/latest/download/SilentCMD.zip) zip file.
-0. Extract the `SilentCMD.zip` archive, it will extract a `SilentCMD.exe` file.
-0. Move both `vdagent.exe` and `SilentCMD.exe` files to `C:\Windows\System32` folder.
-0. Add a new task into Task Scheduler by [Creating a task using the steps](#creating-a-task-using-the-steps) **OR**  [Importing the file below](#importing-the-file-below) directly into task scheduler.
-0. Restart your computer to reflect the changed done.
+01. In Proxmox, after installation of **Windows** machine, set `Display` to `SPICE` and RAM to `32` MB. After setting it will show `SPICE(qxl,memory=32)`.
+02. Increase the resolution to any preferred resolution, so you can work for the time being.
+03. [Download](https://github.com/anandphulwani/vd_agent/releases/latest/download/VMware-tools-windows-9.4.6_MouseDrivers.rar) the mouse driver rar file, extract the drivers, Update the "Mouse driver" from the "Device Manager" window. Once the driver is updated, the mouse device is shown as "VMware Pointing Device". (to rectify the problem of mouse misbehaving in noVNC).
+04. Download [SPICE guest tools](https://www.spice-space.org/download/windows/spice-guest-tools/spice-guest-tools-latest.exe) and install it.
+05. Download latest [vdagent.exe](https://github.com/anandphulwani/vd_agent/releases/latest/download/vdagent.exe) executable.
+06. Download latest [SilentCMD.zip](https://github.com/anandphulwani/vd_agent/releases/latest/download/SilentCMD.zip) zip file.
+07. Extract the `SilentCMD.zip` archive, it will extract a `SilentCMD.exe` file.
+08. Move both `vdagent.exe` and `SilentCMD.exe` files to `C:\Windows\System32` folder.
+09. Add a new task into Task Scheduler by [Creating a task using the steps](#creating-a-task-using-the-steps) **OR**  [Importing the file below](#importing-the-file-below) directly into task scheduler.
+10. Restart your computer to reflect the changed done.
 
 ***
 ### Creating a task using the steps
